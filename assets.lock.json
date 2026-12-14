@@ -1,0 +1,122 @@
+{
+  "openCore": "1.0.8",
+  "target": {
+    "version": "15.8.3",
+    "build": "24H241"
+  },
+  "recovery": {
+    "version": "15.4.1",
+    "build": "24E263",
+    "boardId": "Mac-7BA5B2D9E42DDD94",
+    "osType": "default",
+    "appleProduct": "696-28424",
+    "signedChunks": 85
+  },
+  "assets": [
+    {
+      "file": "OpenCore-1.0.8-RELEASE.zip",
+      "bytes": 10544084,
+      "sha256": "2011e8b7216ecb2645d97ea710df965947edd406846e92050b9bc4190be6d27b",
+      "url": "https://github.com/acidanthera/OpenCorePkg/releases/download/1.0.8/OpenCore-1.0.8-RELEASE.zip",
+      "group": "efi"
+    },
+    {
+      "file": "kexts/Lilu-1.7.2-RELEASE.zip",
+      "bytes": 781360,
+      "sha256": "53967d7dcfaab01023a33df2e969a89522f13d6654a6a56ac4711b62dabf3ab8",
+      "url": "https://github.com/acidanthera/Lilu/releases/download/1.7.2/Lilu-1.7.2-RELEASE.zip",
+      "group": "efi"
+    },
+    {
+      "file": "kexts/VirtualSMC-1.3.8-RELEASE.zip",
+      "bytes": 1400933,
+      "sha256": "2e29a8aaf91b4eb0bcdf5913ed17e70f5cf76531122acd4132eff7813a54de8b",
+      "url": "https://github.com/acidanthera/VirtualSMC/releases/download/1.3.8/VirtualSMC-1.3.8-RELEASE.zip",
+      "group": "efi"
+    },
+    {
+      "file": "kexts/BlueToolFixup-2.7.2-RELEASE.zip",
+      "bytes": 5422378,
+      "sha256": "e1c1c55347526d031a8ae2fdd1f52efa3019161e497fb38e1cfa809752f8af21",
+      "url": "https://github.com/acidanthera/BrcmPatchRAM/releases/download/2.7.2/BrcmPatchRAM-2.7.2-RELEASE.zip",
+      "group": "efi"
+    },
+    {
+      "file": "kexts/RealtekRTL8111-V3.0.0.zip",
+      "bytes": 180409,
+      "sha256": "a0f2e64ac3c76e2d416ff88f35a197ce229e74ea78e968631a736a43b4d8231c",
+      "url": "https://github.com/Mieze/RTL8111_driver_for_OS_X/releases/download/v3.0.0/RealtekRTL8111-V3.0.0.zip",
+      "group": "efi"
+    },
+    {
+      "file": "kexts/itlwm_v2.3.0_stable.kext.zip",
+      "bytes": 15094333,
+      "sha256": "31ed2e5b4bca92645bfab0a397a1f50212c72a04ea15591c061fe74233e4f82b",
+      "url": "https://github.com/OpenIntelWireless/itlwm/releases/download/v2.3.0/itlwm_v2.3.0_stable.kext.zip",
+      "group": "efi"
+    },
+    {
+      "file": "kexts/IntelBluetooth-v2.4.0.zip",
+      "bytes": 11440164,
+      "sha256": "78418daa11f620012fc53ba68cbd643c2642a45f2f96c594fd01aaf2bc68fe2b",
+      "url": "https://github.com/OpenIntelWireless/IntelBluetoothFirmware/releases/download/v2.4.0/IntelBluetooth-v2.4.0.zip",
+      "group": "efi"
+    },
+    {
+      "file": "kexts/NootedRed-0.8.10-RELEASE.zip",
+      "bytes": 1257970,
+      "sha256": "28767001f2bbe12d648313e0e3b0c5adb1ac2c2d1f844e4212ee2f88d486da66",
+      "url": "https://github.com/ChefKissInc/NootedRed/releases/download/v0.8.10/NootedRed-0.8.10-RELEASE.zip",
+      "group": "efi"
+    },
+    {
+      "file": "kexts/cgartlab-SER5-Max-4e81e96.zip",
+      "bytes": 111953210,
+      "sha256": "5703e002a804ea16bffbc560f1b570ea20107266e60f98220275a222663c6eb8",
+      "url": "https://github.com/cgartlab/Beelink-SER5-Max-Hackintosh/archive/4e81e96ca84f1dc19d22936100045bf7205fef7f.zip",
+      "group": "efi"
+    },
+    {
+      "file": "kexts/zer0bytz-SER5-Pro-96e4797.zip",
+      "bytes": 30672511,
+      "sha256": "2e88302f27c38097fd923efd2cff4e414c8a4dc3ffb6114d2bc618ade509049f",
+      "url": "https://github.com/zer0bytz/Beelink-SER5-Pro-MacOS15.5/archive/96e47977b9759b87d8e711f4d34d259c3263c33f.zip",
+      "group": "efi"
+    },
+    {
+      "file": "kexts/HfsPlus.efi",
+      "bytes": 37892,
+      "sha256": "a55b5fff36578864ba6792c4c6369c71f6f35b61dd5a853ddf8583cd36c31d8f",
+      "url": "https://raw.githubusercontent.com/acidanthera/OcBinaryData/c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Drivers/HfsPlus.efi",
+      "group": "efi"
+    },
+    {
+      "file": "com.apple.recovery.boot/BaseSystem.dmg",
+      "bytes": 884317790,
+      "sha256": "7314eb401f5e84087f621b3599f0ad21ca3cdcc2685ea2da7f76806792328e20",
+      "url": "http://oscdn.apple.com/content/downloads/04/11/082-33203/orvwro1v8xhjrakr7tvl5hu1s1ew3epxne/RecoveryImage/BaseSystem.dmg",
+      "group": "recovery"
+    },
+    {
+      "file": "com.apple.recovery.boot/BaseSystem.chunklist",
+      "bytes": 3352,
+      "sha256": "dbf262b83a16d55f1b2d8ce8ce95986561f8e889719524ea4b7aa22a2417ca27",
+      "url": "http://oscdn.apple.com/content/downloads/04/11/082-33203/orvwro1v8xhjrakr7tvl5hu1s1ew3epxne/RecoveryImage/BaseSystem.chunklist",
+      "group": "recovery"
+    },
+    {
+      "file": "HeliPort.dmg",
+      "bytes": 8601948,
+      "sha256": "49cbe7abea742a3c662a836f14c05b79b3e6e6577c897b57101f5bd0a086eec8",
+      "url": "https://github.com/OpenIntelWireless/HeliPort/releases/download/v1.5.0/HeliPort.dmg",
+      "group": "extras"
+    },
+    {
+      "file": "InstallAssistant-Sequoia-15.8.3-24H241.pkg",
+      "bytes": 15667278673,
+      "sha256": "651a980c766cd168427e971fb7044cc2317351b5bda5e9bffe18fff25096d645",
+      "url": "https://swcdn.apple.com/content/downloads/35/30/142-54123-A_L1FDSOKH17/4v632s6ip8ranyhu7hc09akv6d5239x9tq/InstallAssistant.pkg",
+      "group": "full"
+    }
+  ]
+}
